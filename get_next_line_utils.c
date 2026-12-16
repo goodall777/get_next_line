@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   get_next_line_utils.c                              :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: gucakmak <gucakmak@student.42istanbul.c    +#+  +:+       +#+        */
+/*   By: gucakmak@student.42istanbul.com.tr         +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 13:57:18 by gucakmak          #+#    #+#             */
-/*   Updated: 2026/12/07 13:57:22 by gucakmak         ###   ########.fr       */
+/*   Updated: 2026/12/16 18:04:47 by gucakmak         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -77,4 +77,11 @@ char	*ft_strjoin(char *s1, char *s2)
 	free(s1);
 	p[i] = '\0';
 	return (p);
+}
+
+char	*ft_free(char *a, char *b)
+{
+	free(a);
+	free(b);
+	return (NULL);
 }
